@@ -1,0 +1,55 @@
+Category,Band,Band_Description,Question_ID,Question_Text
+Physics,Band 1,Children Level,PHY_B1_001,Why does an apple fall to the ground when you drop it?
+Physics,Band 1,Children Level,PHY_B1_002,Why do objects float in water sometimes and sink other times?
+Physics,Band 1,Children Level,PHY_B1_003,Why does a shadow get longer in the evening?
+Physics,Band 1,Children Level,PHY_B1_004,How does a simple toy car move when you push it?
+Physics,Band 1,Children Level,PHY_B1_005,Why does a balloon rise when filled with helium?
+Physics,Band 1,Children Level,PHY_B1_006,Why do some materials feel warmer than others at the same room temperature?
+Physics,Band 1,Children Level,PHY_B1_007,How does rubbing your hands together make them warmer?
+Physics,Band 1,Children Level,PHY_B1_008,Why do we see our reflection in a calm puddle?
+Physics,Band 1,Children Level,PHY_B1_009,How does a spinning top stay upright for a short time?
+Physics,Band 1,Children Level,PHY_B1_010,Why do strings on musical instruments vibrate when plucked?
+,,,,
+Physics,Band 2,School Level,PHY_B2_001,How does friction between shoes and ground help you walk without slipping?
+Physics,Band 2,School Level,PHY_B2_002,Why does a bicycle lean when turning and how does that help stability?
+Physics,Band 2,School Level,PHY_B2_003,How does the shape of a boat help it float despite being heavy?
+Physics,Band 2,School Level,PHY_B2_004,Why does sound travel faster in steel than in air?
+Physics,Band 2,School Level,PHY_B2_005,How does a lens form a clearer image on the retina of the eye?
+Physics,Band 2,School Level,PHY_B2_006,Why do hot air balloons rise when the air inside is heated?
+Physics,Band 2,School Level,PHY_B2_007,How does a lever make it easier to lift a heavy object?
+Physics,Band 2,School Level,PHY_B2_008,Why does a pendulum eventually stop swinging in a normal environment?
+Physics,Band 2,School Level,PHY_B2_009,How does changing the length of a string affect the pitch of a plucked string instrument?
+Physics,Band 2,School Level,PHY_B2_010,Why does light bend when it passes from air into water?
+,,,,
+Physics,Band 3,High School Level,PHY_B3_001,How does conservation of energy explain the motion of a roller coaster car on a track?
+Physics,Band 3,High School Level,PHY_B3_002,Why does electrical resistance change with temperature in most conductors?
+Physics,Band 3,High School Level,PHY_B3_003,How does constructive and destructive interference explain patterns in water waves?
+Physics,Band 3,High School Level,PHY_B3_004,How does the Doppler effect change the observed frequency of a passing ambulance siren?
+Physics,Band 3,High School Level,PHY_B3_005,How does pressure vary with depth in a column of water and what practical effects does this have?
+Physics,Band 3,High School Level,PHY_B3_006,Why do metals typically conduct electricity better than non-metals?
+Physics,Band 3,High School Level,PHY_B3_007,How does angular momentum conservation explain a figure skater pulling in her arms to spin faster?
+Physics,Band 3,High School Level,PHY_B3_008,How does the greenhouse effect trap heat in Earth's atmosphere in basic terms?
+Physics,Band 3,High School Level,PHY_B3_009,How do polarization filters reduce glare from horizontal surfaces?
+Physics,Band 3,High School Level,PHY_B3_010,Why do waves diffract around obstacles and how does slit width affect diffraction patterns?
+,,,,
+Physics,Band 4,Undergraduate Level,PHY_B4_001,How does Maxwell's concept of fields unify electricity and magnetism in practical terms?
+Physics,Band 4,Undergraduate Level,PHY_B4_002,How does impedance affect signal transmission in an electrical circuit at high frequencies?
+Physics,Band 4,Undergraduate Level,PHY_B4_003,Explain the physical basis of resonance and how resonant systems are used in engineering.
+Physics,Band 4,Undergraduate Level,PHY_B4_004,How does the concept of effective mass influence the motion of electrons in a crystalline solid?
+Physics,Band 4,Undergraduate Level,PHY_B4_005,How do boundary conditions determine standing wave modes in a confined system?
+Physics,Band 4,Undergraduate Level,PHY_B4_006,How do non-conservative forces alter the mechanical energy of a system in real-world examples?
+Physics,Band 4,Undergraduate Level,PHY_B4_007,Describe how thermodynamic cycles (e.g.
+Physics,Band 4,Undergraduate Level,PHY_B4_008,How does fluid viscosity affect flow regimes and practical pump selection?
+Physics,Band 4,Undergraduate Level,PHY_B4_009,Explain how diffraction limits the resolving power of optical instruments.
+Physics,Band 4,Undergraduate Level,PHY_B4_010,How does the photoelectric effect provide evidence for quantization of light energy?
+,,,,
+Physics,Band 5,Advanced Level,PHY_B5_001,"How do magnetic confinement techniques (e.g., tokamaks) control plasma for fusion experiments?"
+Physics,Band 5,Advanced Level,PHY_B5_002,Explain how relativistic time dilation would affect precise timing instruments on a fast-moving spacecraft.
+Physics,Band 5,Advanced Level,PHY_B5_003,How do topological materials exhibit protected surface states and why are these useful technologically?
+Physics,Band 5,Advanced Level,PHY_B5_004,How does quantum tunneling enable certain semiconductor devices to function?
+Physics,Band 5,Advanced Level,PHY_B5_005,Explain how dispersion relations influence pulse broadening in optical fiber communications.
+Physics,Band 5,Advanced Level,PHY_B5_006,How do symmetry principles constrain possible physical laws in particle physics?
+Physics,Band 5,Advanced Level,PHY_B5_007,Discuss how precision interferometry can detect gravitational waves and what limits sensitivity.
+Physics,Band 5,Advanced Level,PHY_B5_008,How does Landau quantization appear in two-dimensional electron systems under strong magnetic fields?
+Physics,Band 5,Advanced Level,PHY_B5_009,Explain the role of coherence and decoherence in building scalable quantum information devices.
+Physics,Band 5,Advanced Level,PHY_B5_010,How do non-linear optical processes produce new frequencies in laser systems?

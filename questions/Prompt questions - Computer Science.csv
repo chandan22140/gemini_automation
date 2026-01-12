@@ -1,0 +1,55 @@
+Category,Band,Band_Description,Question_ID,Question_Text
+Computer Science,Band 1,Children Level,CS_B1_001,What is a computer program and what does it help a computer do?
+Computer Science,Band 1,Children Level,CS_B1_002,Why do computers follow instructions exactly as they are written?
+Computer Science,Band 1,Children Level,CS_B1_003,What is an algorithm in simple terms and where do we see algorithms in daily life?
+Computer Science,Band 1,Children Level,CS_B1_004,How does repeating an instruction help complete tasks faster?
+Computer Science,Band 1,Children Level,CS_B1_005,Why do computers need steps to be in the correct order?
+Computer Science,Band 1,Children Level,CS_B1_006,What does it mean when a program makes a decision?
+Computer Science,Band 1,Children Level,CS_B1_007,How does a computer know when to stop doing a repeated task?
+Computer Science,Band 1,Children Level,CS_B1_008,Why do errors happen when instructions are unclear?
+Computer Science,Band 1,Children Level,CS_B1_009,How does a simple calculator app know what result to show?
+Computer Science,Band 1,Children Level,CS_B1_010,What is automation and how does it make tasks easier for people?
+,,,,
+Computer Science,Band 2,School Level,CS_B2_001,How do loops reduce repetition when writing simple programs?
+Computer Science,Band 2,School Level,CS_B2_002,Why are conditions important for making decisions in programs?
+Computer Science,Band 2,School Level,CS_B2_003,How does a flowchart help represent an algorithm visually?
+Computer Science,Band 2,School Level,CS_B2_004,What is debugging and why is it an essential part of programming?
+Computer Science,Band 2,School Level,CS_B2_005,How does a program use input to produce different outputs?
+Computer Science,Band 2,School Level,CS_B2_006,Why are variables useful for storing changing information?
+Computer Science,Band 2,School Level,CS_B2_007,How does automation improve efficiency in everyday systems like traffic signals?
+Computer Science,Band 2,School Level,CS_B2_008,What is randomness in computing and where is it commonly used?
+Computer Science,Band 2,School Level,CS_B2_009,How does probability help a program make choices in simple games?
+Computer Science,Band 2,School Level,CS_B2_010,Why is breaking a big problem into smaller steps useful in programming?
+,,,,
+Computer Science,Band 3,High School Level,CS_B3_001,How do different types of loops handle repeated actions in programs?
+Computer Science,Band 3,High School Level,CS_B3_002,What role do algorithms play in sorting information efficiently?
+Computer Science,Band 3,High School Level,CS_B3_003,How does conditional logic control program flow?
+Computer Science,Band 3,High School Level,CS_B3_004,Why is algorithm efficiency important even for small applications?
+Computer Science,Band 3,High School Level,CS_B3_005,How do simulations use probability to model real-world systems?
+Computer Science,Band 3,High School Level,CS_B3_006,How does automation reduce human error in repetitive digital tasks?
+Computer Science,Band 3,High School Level,CS_B3_007,What is the purpose of functions or methods in program design?
+Computer Science,Band 3,High School Level,CS_B3_008,How do basic search algorithms locate information in a dataset?
+Computer Science,Band 3,High School Level,CS_B3_009,Why is pseudocode useful before writing actual code?
+Computer Science,Band 3,High School Level,CS_B3_010,How do probability-based decisions improve game AI behavior?
+,,,,
+Computer Science,Band 4,Undergraduate Level,CS_B4_001,How do iterative and recursive approaches differ in solving computational problems?
+Computer Science,Band 4,Undergraduate Level,CS_B4_002,Explain how algorithm design choices affect time and space efficiency.
+Computer Science,Band 4,Undergraduate Level,CS_B4_003,How do automated systems schedule tasks in operating systems?
+Computer Science,Band 4,Undergraduate Level,CS_B4_004,How does statistical analysis help evaluate algorithm performance?
+Computer Science,Band 4,Undergraduate Level,CS_B4_005,Explain how decision trees use probability to classify data.
+Computer Science,Band 4,Undergraduate Level,CS_B4_006,How do loops and conditionals interact in real-world software systems?
+Computer Science,Band 4,Undergraduate Level,CS_B4_007,Why is modular programming important for maintaining large codebases?
+Computer Science,Band 4,Undergraduate Level,CS_B4_008,How does automation support continuous integration and deployment pipelines?
+Computer Science,Band 4,Undergraduate Level,CS_B4_009,How do randomized algorithms differ from deterministic ones conceptually?
+Computer Science,Band 4,Undergraduate Level,CS_B4_010,How does algorithmic thinking help in designing scalable software solutions?
+,,,,
+Computer Science,Band 5,Advanced Level,CS_B5_001,How do probabilistic algorithms trade certainty for performance in large-scale systems?
+Computer Science,Band 5,Advanced Level,CS_B5_002,Explain how machine learning algorithms rely on statistical patterns rather than explicit rules.
+Computer Science,Band 5,Advanced Level,CS_B5_003,How does automation influence software reliability and operational risk?
+Computer Science,Band 5,Advanced Level,CS_B5_004,Discuss challenges in designing algorithms for real-time decision-making systems.
+Computer Science,Band 5,Advanced Level,CS_B5_005,How do feedback loops affect stability in automated control systems?
+Computer Science,Band 5,Advanced Level,CS_B5_006,Explain ethical considerations in deploying automated decision-making algorithms.
+Computer Science,Band 5,Advanced Level,CS_B5_007,How do probabilistic models handle uncertainty in predictive software systems?
+Computer Science,Band 5,Advanced Level,CS_B5_008,How does algorithmic bias arise and what design choices can reduce it?
+Computer Science,Band 5,Advanced Level,CS_B5_009,Discuss trade-offs between accuracy and efficiency in large-scale automated systems.
+Computer Science,Band 5,Advanced Level,CS_B5_010,"How does combining algorithms, automation, and statistics enable modern intelligent systems?"

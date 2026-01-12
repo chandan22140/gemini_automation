@@ -1,0 +1,54 @@
+Medical,Band 1,Children Level,MED_B1_001,Why is it important to wash hands before eating and after using the restroom?
+Medical,Band 1,Children Level,MED_B1_002,How does brushing teeth help keep your mouth healthy?
+Medical,Band 1,Children Level,MED_B1_003,Why do we need to sleep regularly for good health?
+Medical,Band 1,Children Level,MED_B1_004,What basic steps should you take if you get a small cut?
+Medical,Band 1,Children Level,MED_B1_005,"Why should children eat a variety of foods, including fruits and vegetables?"
+Medical,Band 1,Children Level,MED_B1_006,How does wearing a helmet help protect you while riding a bicycle?
+Medical,Band 1,Children Level,MED_B1_007,Why is it important to stay hydrated during play or exercise?
+Medical,Band 1,Children Level,MED_B1_008,How do vaccines help prevent some childhood illnesses in simple terms?
+Medical,Band 1,Children Level,MED_B1_009,Why should you cover your mouth when you cough?
+Medical,Band 1,Children Level,MED_B1_010,How does regular exercise help your heart stay healthy?
+,,,,
+Medical,Band 2,School Level,MED_B2_001,How does a balanced diet support healthy growth during childhood?
+Medical,Band 2,School Level,MED_B2_002,Why is it important to finish a prescribed course of antibiotics even if you feel better?
+Medical,Band 2,School Level,MED_B2_003,How does insulin help control blood sugar levels in the body (conceptual)?
+Medical,Band 2,School Level,MED_B2_004,What are common causes and preventive measures for dehydration in children?
+Medical,Band 2,School Level,MED_B2_005,How does the immune system generally respond to an infection?
+Medical,Band 2,School Level,MED_B2_006,Why is mental well-being important for school performance and social life?
+Medical,Band 2,School Level,MED_B2_007,How do routine vaccinations contribute to community health?
+Medical,Band 2,School Level,MED_B2_008,What basic hygiene practices reduce the spread of contagious diseases?
+Medical,Band 2,School Level,MED_B2_009,How does sleep affect learning and memory consolidation?
+Medical,Band 2,School Level,MED_B2_010,Why is sun protection important and what simple measures help prevent sunburn?
+,,,,
+Medical,Band 3,High School Level,MED_B3_001,How do public health campaigns reduce the incidence of preventable diseases?
+Medical,Band 3,High School Level,MED_B3_002,Why is antibiotic stewardship important and how can it be practised at a community level?
+Medical,Band 3,High School Level,MED_B3_003,How does the cardiovascular system respond to regular aerobic exercise?
+Medical,Band 3,High School Level,MED_B3_004,What is the role of screening programs in early disease detection and what are key trade-offs?
+Medical,Band 3,High School Level,MED_B3_005,How do lifestyle factors influence the risk of developing type 2 diabetes?
+Medical,Band 3,High School Level,MED_B3_006,Why is hydration status important for kidney function and how is it maintained?
+Medical,Band 3,High School Level,MED_B3_007,How does smoking affect respiratory health at a physiological level?
+Medical,Band 3,High School Level,MED_B3_008,What factors influence the spread of airborne infectious diseases in schools?
+Medical,Band 3,High School Level,MED_B3_009,How does basic pain management balance efficacy and safety in common injuries?
+Medical,Band 3,High School Level,MED_B3_010,Why are cold-chain logistics important for vaccine distribution?
+,,,,
+Medical,Band 4,Undergraduate Level,MED_B4_001,"How do diagnostic imaging techniques (e.g., X-ray, ultrasound) differ in their basic operating principles and typical uses?"
+Medical,Band 4,Undergraduate Level,MED_B4_002,How does pharmacokinetics (conceptual) influence dosing schedules of medicines?
+Medical,Band 4,Undergraduate Level,MED_B4_003,Explain the public health importance of herd immunity in controlling infectious disease outbreaks.
+Medical,Band 4,Undergraduate Level,MED_B4_004,How do comorbidities complicate treatment choices for chronic diseases?
+Medical,Band 4,Undergraduate Level,MED_B4_005,How does antibiotic resistance emerge and what strategies mitigate its development?
+Medical,Band 4,Undergraduate Level,MED_B4_006,Why is informed consent essential in clinical practice and medical research?
+Medical,Band 4,Undergraduate Level,MED_B4_007,How do social determinants of health influence access to healthcare services?
+Medical,Band 4,Undergraduate Level,MED_B4_008,Explain the concept of differential diagnosis and its role in clinical reasoning.
+Medical,Band 4,Undergraduate Level,MED_B4_009,How do vaccination strategies differ between routine immunization and outbreak response?
+Medical,Band 4,Undergraduate Level,MED_B4_010,What considerations determine the selection of diagnostic tests for a suspected infection?
+,,,,
+Medical,Band 5,Advanced Level,MED_B5_001,How do randomized controlled trials establish causality and what are their key limitations in clinical research?
+Medical,Band 5,Advanced Level,MED_B5_002,Explain how pharmacogenomics could personalize drug therapy and what barriers exist to implementation.
+Medical,Band 5,Advanced Level,MED_B5_003,How do health systems adapt to manage surge capacity during pandemics?
+Medical,Band 5,Advanced Level,MED_B5_004,Discuss ethical tensions that arise when allocating scarce medical resources.
+Medical,Band 5,Advanced Level,MED_B5_005,How does translational medicine bridge laboratory discoveries and clinical applications?
+Medical,Band 5,Advanced Level,MED_B5_006,Explain the role of biomarkers in disease prognosis and treatment selection.
+Medical,Band 5,Advanced Level,MED_B5_007,How can implementation science improve the uptake of evidence-based interventions in healthcare?
+Medical,Band 5,Advanced Level,MED_B5_008,Discuss challenges and safeguards in using AI tools for diagnostic decision support.
+Medical,Band 5,Advanced Level,MED_B5_009,How does global health governance influence responses to cross-border health threats?
+Medical,Band 5,Advanced Level,MED_B5_010,Explain the concept of precision public health and possible advantages over traditional approaches.
